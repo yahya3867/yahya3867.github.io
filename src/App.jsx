@@ -45,8 +45,20 @@ export default function App() {
      <a className="home-link" href="/"><BrandMark />Yahya Masri</a>
      {Content ? <Content heading="h1" /> : <section className="block"><h1 className="block-title">Page not found</h1><p>That page doesn't exist. <a href="/">Back to the homepage.</a></p></section>}
     </>}
-    <p className="colophon">&copy; {new Date().getFullYear()} Yahya Masri</p>
    </main>
+   <footer className="site-footer">
+    <div className="page">
+     {isHome && (
+      <nav className="intro-nav" aria-label="Explore my work">
+       <a href="/publications">Publications</a>
+       <a href="/projects">Projects</a>
+       <a href="/recent">Recent</a>
+       <a href="/contact">Get in touch ↗</a>
+      </nav>
+     )}
+     <p className="colophon">&copy; {new Date().getFullYear()} Yahya Masri</p>
+    </div>
+   </footer>
   </>
  );
 }

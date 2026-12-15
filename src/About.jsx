@@ -13,13 +13,6 @@ const Intro = () => {
 				digital twins for infrastructure monitoring and geospatial intelligence.
 			</p>
 			<p>Outside of work, I play tennis and chess and enjoy traveling.</p>
-			<nav className="intro-nav" aria-label="Explore my work">
-				<a href="/publications">Publications</a>
-				<a href="/projects">Projects</a>
-				<a href="/recent">Recent</a>
-				<a href="/contact">Get in touch ↗</a>
-
-			</nav>
 		</header>
 	);
 };
