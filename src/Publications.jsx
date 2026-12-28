@@ -5,7 +5,7 @@ const PAPERS = [
 		venue: "MDPI Computers",
 		year: "2026",
 		link: "https://www.mdpi.com/2073-431X/15/7/430",
-		citations: 4,
+		citations: 5,
 	},
 	{
 		title: "Digital twins as decision infrastructure: evolution, architecture, and research roadmap",
@@ -29,7 +29,7 @@ const PAPERS = [
 		venue: "International Journal of Digital Earth",
 		year: "2025",
 		link: "https://www.tandfonline.com/doi/full/10.1080/17538947.2025.2521786",
-		citations: 8,
+		citations: 9,
 	},
 	{
 		title: "Comparative analysis of BERT and GPT for classifying crisis news with Sudan conflict as an example",
@@ -37,7 +37,7 @@ const PAPERS = [
 		venue: "MDPI Algorithms",
 		year: "2025",
 		link: "https://www.mdpi.com/1999-4893/18/7/420",
-		citations: 4,
+		citations: 6,
 	},
 ];
 
